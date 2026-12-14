@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#DFC498" />
+      <stop offset="50%" stop-color="#C5A572" />
+      <stop offset="100%" stop-color="#9A723D" />
+    </linearGradient>
+  </defs>
+  <circle cx="50" cy="50" r="48" fill="#FCFBF8" stroke="url(#goldGrad)" stroke-width="2.5" />
+  <circle cx="50" cy="50" r="43" fill="none" stroke="url(#goldGrad)" stroke-width="0.7" stroke-opacity="0.6" />
+  <text x="22" y="61" font-family="Georgia, 'Times New Roman', serif" font-size="44" fill="url(#goldGrad)" font-weight="400">B</text>
+  <text x="44" y="72" font-family="Georgia, 'Times New Roman', serif" font-size="42" fill="url(#goldGrad)" font-weight="400">N</text>
+  <path d="M74 20 L75.6 25.4 L81 27 L75.6 28.6 L74 34 L72.4 28.6 L67 27 L72.4 25.4 Z" fill="url(#goldGrad)" />
+</svg>

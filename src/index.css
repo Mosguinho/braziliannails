@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-script: "Caveat", cursive;
+
+  --color-ivory: #FCFBF8;
+  --color-cream: #F6F1E9;
+  --color-linen: #EFE7DA;
+  --color-sand: #E8D9C5;
+  --color-gold: #C5A572;
+  --color-gold-light: #DFC498;
+  --color-gold-deep: #9E7342;
+  --color-espresso: #3D2B1F;
+  --color-espresso-dark: #241811;
+  --color-noir: #17120F;
+  --color-taupe: #6B5B4E;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--color-ivory);
+    color: var(--color-espresso);
+    overflow-x: hidden;
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-serif);
+  }
+}
+
+.font-serif-editorial {
+  font-family: var(--font-serif);
+}
+
+.font-script-accent {
+  font-family: var(--font-script);
+}
+
+.gold-shimmer-text {
+  background: linear-gradient(135deg, #D9BC8C 0%, #B8935E 50%, #9E7342 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.luxury-shadow {
+  box-shadow: 0 20px 50px -24px rgba(61, 43, 31, 0.14);
+}
+
+.luxury-shadow-sm {
+  box-shadow: 0 10px 30px -14px rgba(61, 43, 31, 0.1);
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@keyframes subtleFloat {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-5px);
+  }
+}
+
+.animate-subtle-float {
+  animation: subtleFloat 5s ease-in-out infinite;
+}
